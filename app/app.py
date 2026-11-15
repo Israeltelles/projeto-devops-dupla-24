@@ -2,8 +2,8 @@ import os
 from flask import Flask, jsonify
 # ===== VARIAÇÃO DA DUPLA (mude estes valores) =====
 NOME_DUPLA = "dupla-24"
-MENSAGEM = "Olá da minha API"
-PORTA = 5000
+MENSAGEM = "Ola da dupla 24"
+PORTA = 5024
 # ==================================================
 VERSAO = os.environ.get("APP_VERSION", "v1")
 app = Flask(__name__)
