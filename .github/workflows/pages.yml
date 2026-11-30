@@ -27,6 +27,7 @@ jobs:
           cd app && python -m pytest -q
       - name: Gerar página de status
         run: |
+          mkdir -p site
           cat > site/status.html <<EOF
           <!doctype html>
           <html lang="pt-BR"><head><meta charset="utf-8">
